@@ -1,0 +1,389 @@
+lockfile_version: '4'
+apm_version: 0.39.0
+manifest_targets:
+- copilot
+dependencies:
+- repo_url: francholab/skills
+  name: decision-records
+  host: github.com
+  resolved_commit: 38282c843940c0907a45feb364248df49d1cb5d5
+  resolved_ref: main
+  version: unknown
+  virtual_path: plugins/francho-decision-records/skills/decision-records
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/decision-records
+  - .agents/skills/decision-records/LICENSE.txt
+  - .agents/skills/decision-records/SKILL.md
+  - .agents/skills/decision-records/references/cli.md
+  - .agents/skills/decision-records/scripts/decision-records.mjs
+  - .agents/skills/decision-records/templates/decision-record.md
+  - .agents/skills/decision-records/tests/decision-records.test.mjs
+  deployed_file_hashes:
+    .agents/skills/decision-records/LICENSE.txt: sha256:6f2012aa3797b711a4f4da76478968c822b9efda4ebfc2b3296c61a5e14bda53
+    .agents/skills/decision-records/SKILL.md: sha256:4c7b890c63c9bb1690d136bb125a0d2a19bed3635c97dcbd180074fbfeaf4738
+    .agents/skills/decision-records/references/cli.md: sha256:722e6631608aef8dacb0931fd7bcef23768446ea885763353e6ba7bf31e92416
+    .agents/skills/decision-records/scripts/decision-records.mjs: sha256:4c5158ca2949237bc51aa0eec52477e986790971fcb8e0dea76575f3958a6f5a
+    .agents/skills/decision-records/templates/decision-record.md: sha256:2d63862b4af0a571667793bcc0265a60413fcb752739f3d1acbdabb677edec22
+    .agents/skills/decision-records/tests/decision-records.test.mjs: sha256:4bfa2743d69303cc466f3d643288ca05969b61ddfa287289f9de38082c2f2272
+  content_hash: sha256:38c42339477fa9a84f898724758664bd4429c845032d1cdaf4faaea534dba5bc
+- repo_url: mattpocock/skills
+  name: grill-me
+  host: github.com
+  resolved_commit: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  resolved_ref: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  version: unknown
+  virtual_path: skills/productivity/grill-me
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grill-me
+  - .agents/skills/grill-me/LICENSE
+  - .agents/skills/grill-me/SKILL.md
+  - .agents/skills/grill-me/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/grill-me/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grill-me/SKILL.md: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+    .agents/skills/grill-me/agents/openai.yaml: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+  content_hash: sha256:eb2880386e9259f4ca51167f518c81cea969850d8f45bd8f79f579dcbbad902e
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mattpocock/skills
+  name: grilling
+  host: github.com
+  resolved_commit: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  resolved_ref: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  version: unknown
+  virtual_path: skills/productivity/grilling
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grilling
+  - .agents/skills/grilling/LICENSE
+  - .agents/skills/grilling/SKILL.md
+  - .agents/skills/grilling/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/grilling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grilling/SKILL.md: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+    .agents/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+  content_hash: sha256:6ab7676f85887896c10671e1ab5ac30195c8d036a4d607963407b8b05947f980
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mattpocock/skills
+  name: wait-what
+  host: github.com
+  resolved_commit: d80fa0f4ebe0c5714af0adf8670336065233ecc6
+  resolved_ref: d80fa0f
+  version: unknown
+  virtual_path: skills/productivity/wait-what
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/wait-what
+  - .agents/skills/wait-what/LICENSE
+  - .agents/skills/wait-what/SKILL.md
+  - .agents/skills/wait-what/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/wait-what/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/wait-what/SKILL.md: sha256:d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905
+    .agents/skills/wait-what/agents/openai.yaml: sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999
+  content_hash: sha256:4644efd6cbbd41d190d8a73a55c48d2367ae11a5cce1cf622db7b3437d7641a3
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mattpocock/skills
+  name: writing-for-agents
+  host: github.com
+  resolved_commit: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  resolved_ref: d81f3a183412e71a5b1e84ca21bc1a35eea03a60
+  version: unknown
+  virtual_path: skills/productivity/writing-for-agents
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/writing-for-agents
+  - .agents/skills/writing-for-agents/LICENSE
+  - .agents/skills/writing-for-agents/SKILL-MECHANICS.md
+  - .agents/skills/writing-for-agents/SKILL.md
+  - .agents/skills/writing-for-agents/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/writing-for-agents/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/writing-for-agents/SKILL-MECHANICS.md: sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059
+    .agents/skills/writing-for-agents/SKILL.md: sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a
+    .agents/skills/writing-for-agents/agents/openai.yaml: sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b
+  content_hash: sha256:dfc57c19e0f7a7e9c371966d765700d74ecae7694377c095095ee94f6fd216b3
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mmadariaga/shared-ai
+  name: token-efficient-languages
+  host: github.com
+  resolved_commit: f105300ba5b9adabf472502aa8f63835c9bab9dd
+  resolved_ref: f105300ba5b9adabf472502aa8f63835c9bab9dd
+  version: unknown
+  virtual_path: skills/universal/token-efficient-languages
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/token-efficient-languages
+  - .agents/skills/token-efficient-languages/LICENSE
+  - .agents/skills/token-efficient-languages/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/token-efficient-languages/LICENSE: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
+    .agents/skills/token-efficient-languages/SKILL.md: sha256:400c124bf6675c02c23ab1e9e0884971a33d2b7d995c56de9474397330c5895c
+  content_hash: sha256:bbf9a38dd6717c747b894924f8819bc13f38a45f1b56bd411c15f854d8820d6c
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
+deployments:
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:6f2012aa3797b711a4f4da76478968c822b9efda4ebfc2b3296c61a5e14bda53
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:4c7b890c63c9bb1690d136bb125a0d2a19bed3635c97dcbd180074fbfeaf4738
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/references/cli.md
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:722e6631608aef8dacb0931fd7bcef23768446ea885763353e6ba7bf31e92416
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/scripts/decision-records.mjs
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:4c5158ca2949237bc51aa0eec52477e986790971fcb8e0dea76575f3958a6f5a
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/templates/decision-record.md
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:2d63862b4af0a571667793bcc0265a60413fcb752739f3d1acbdabb677edec22
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/decision-records/tests/decision-records.test.mjs
+  runtime: null
+  scope: project
+  owners:
+  - francholab/skills/plugins/francho-decision-records/skills/decision-records
+  active_owner: francholab/skills/plugins/francho-decision-records/skills/decision-records
+  content_hash: sha256:4bfa2743d69303cc466f3d643288ca05969b61ddfa287289f9de38082c2f2272
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grill-me
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grill-me/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grill-me/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grill-me/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grilling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grilling/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grilling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/grilling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/token-efficient-languages
+  runtime: null
+  scope: project
+  owners:
+  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/token-efficient-languages/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  content_hash: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/token-efficient-languages/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
+  content_hash: sha256:400c124bf6675c02c23ab1e9e0884971a33d2b7d995c56de9474397330c5895c
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wait-what
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/wait-what
+  active_owner: mattpocock/skills/skills/productivity/wait-what
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wait-what/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/wait-what
+  active_owner: mattpocock/skills/skills/productivity/wait-what
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wait-what/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/wait-what
+  active_owner: mattpocock/skills/skills/productivity/wait-what
+  content_hash: sha256:d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/wait-what/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/wait-what
+  active_owner: mattpocock/skills/skills/productivity/wait-what
+  content_hash: sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/writing-for-agents
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/writing-for-agents
+  active_owner: mattpocock/skills/skills/productivity/writing-for-agents
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/writing-for-agents/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/writing-for-agents
+  active_owner: mattpocock/skills/skills/productivity/writing-for-agents
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/writing-for-agents/SKILL-MECHANICS.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/writing-for-agents
+  active_owner: mattpocock/skills/skills/productivity/writing-for-agents
+  content_hash: sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/writing-for-agents/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/writing-for-agents
+  active_owner: mattpocock/skills/skills/productivity/writing-for-agents
+  content_hash: sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/writing-for-agents/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/writing-for-agents
+  active_owner: mattpocock/skills/skills/productivity/writing-for-agents
+  content_hash: sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b
