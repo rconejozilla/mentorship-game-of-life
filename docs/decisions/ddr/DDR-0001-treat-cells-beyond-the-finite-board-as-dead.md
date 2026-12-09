@@ -4,7 +4,17 @@ title: "Treat cells beyond the finite board as dead"
 summary: "Use a finite rectangular board and count every position outside its edges as a dead cell when applying the Game of Life rules."
 supersedes: []
 related: []
+id: "DDR-0001"
+date: "2026-12-09"
+status: "accepted"
+superseded-by: []
+approval: "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09"
+content-sha256: "c0d5a45c1705ebce747f77d90cb766890eeb664560fdb80946b81b9b41de1785"
+retirement-reason: ""
+retirement-approval: ""
 ---
+
+# DDR-0001: Treat cells beyond the finite board as dead
 
 ## Context
 

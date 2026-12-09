@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "counters": {
+    "ADR": 1,
+    "DDR": 1
+  },
+  "records": {
+    "ADR-0001": {
+      "sha256": "2ae759f3f66fedc6e2373512903e4c9eff3a21417a9308f0c96299f56bffd5cc",
+      "date": "2026-12-09",
+      "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09",
+      "retirement": null
+    },
+    "DDR-0001": {
+      "sha256": "c0d5a45c1705ebce747f77d90cb766890eeb664560fdb80946b81b9b41de1785",
+      "date": "2026-12-09",
+      "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09",
+      "retirement": null
+    }
+  },
+  "events": [
+    {
+      "operation": "accept",
+      "at": "2026-12-09T14:16:33.293Z",
+      "id": "ADR-0001",
+      "sha256": "2ae759f3f66fedc6e2373512903e4c9eff3a21417a9308f0c96299f56bffd5cc",
+      "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-09T14:16:46.809Z",
+      "id": "DDR-0001",
+      "sha256": "c0d5a45c1705ebce747f77d90cb766890eeb664560fdb80946b81b9b41de1785",
+      "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09"
+    }
+  ]
+}

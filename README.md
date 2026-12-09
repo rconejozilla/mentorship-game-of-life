@@ -14,3 +14,13 @@ All cells change state at the same time, following these rules:
 4. A dead cell with exactly three live neighbors becomes alive by reproduction.
 
 The process repeats generation after generation. Although the rules are simple, the initial configurations can produce patterns that disappear, remain stable, or change over time.
+
+## Development setup
+
+This repository enforces its guardrails (commit message rules, no unresolved decision-record drafts) through git hooks committed in `.githooks/`. Git does not read hooks from there by default, so after cloning, run once:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+See the `project-guardrails` skill for details.

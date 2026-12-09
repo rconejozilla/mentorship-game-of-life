@@ -1,0 +1,4 @@
+#!/bin/sh
+# Validates the commit message against commit-conventions.
+# See .agents/skills/project-guardrails/SKILL.md for the rules this enforces.
+exec node "$(git rev-parse --show-toplevel)/.agents/skills/project-guardrails/scripts/check-commit-message.mjs" "$1"

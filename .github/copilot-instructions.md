@@ -16,7 +16,8 @@ See [README.md](../README.md) for the project context and game rules.
 - The README does not define whether the grid's edges wrap around each other, nor does it specify controls or UI features. Do not assume those decisions: follow each task's explicit requirements.
 - Preserve existing dependencies and conventions. Add tools or features only when the requirements justify it.
 
-## Commits
+## Guardrails
 
-Follow the `commit-conventions` skill for commit message format, content, and
-authorship rules.
+Follow the `project-guardrails` skill before committing: it names the commit
+message rules, the language rule, and the decision-record draft rule, and
+describes how they are enforced.

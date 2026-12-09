@@ -4,7 +4,17 @@ title: "Use TypeScript, Vite, and Canvas for the web application"
 summary: "Build the educational web game with TypeScript and Vite, render its grid on Canvas, and keep simulation logic independent of rendering."
 supersedes: []
 related: []
+id: "ADR-0001"
+date: "2026-12-09"
+status: "accepted"
+superseded-by: []
+approval: "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09"
+content-sha256: "2ae759f3f66fedc6e2373512903e4c9eff3a21417a9308f0c96299f56bffd5cc"
+retirement-reason: ""
+retirement-approval: ""
 ---
+
+# ADR-0001: Use TypeScript, Vite, and Canvas for the web application
 
 ## Context
 
