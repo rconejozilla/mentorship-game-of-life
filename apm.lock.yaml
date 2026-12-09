@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.0
+apm_version: 0.39.4
 manifest_targets:
 - copilot
 dependencies:
@@ -122,27 +122,6 @@ dependencies:
   - path: LICENSE
     source: LICENSE
     hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
-- repo_url: mmadariaga/shared-ai
-  name: token-efficient-languages
-  host: github.com
-  resolved_commit: f105300ba5b9adabf472502aa8f63835c9bab9dd
-  resolved_ref: f105300ba5b9adabf472502aa8f63835c9bab9dd
-  version: unknown
-  virtual_path: skills/universal/token-efficient-languages
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/token-efficient-languages
-  - .agents/skills/token-efficient-languages/LICENSE
-  - .agents/skills/token-efficient-languages/SKILL.md
-  deployed_file_hashes:
-    .agents/skills/token-efficient-languages/LICENSE: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
-    .agents/skills/token-efficient-languages/SKILL.md: sha256:400c124bf6675c02c23ab1e9e0884971a33d2b7d995c56de9474397330c5895c
-  content_hash: sha256:bbf9a38dd6717c747b894924f8819bc13f38a45f1b56bd411c15f854d8820d6c
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
 deployments:
 - kind: project-relative
   target: copilot
@@ -279,33 +258,6 @@ deployments:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
   content_hash: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/token-efficient-languages
-  runtime: null
-  scope: project
-  owners:
-  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  content_hash: null
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/token-efficient-languages/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  content_hash: sha256:46485dfaf4753a1d2b1a8e7c3bec4910fdd04d95c0205899b49032eb382342f8
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/token-efficient-languages/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  active_owner: mmadariaga/shared-ai/skills/universal/token-efficient-languages
-  content_hash: sha256:400c124bf6675c02c23ab1e9e0884971a33d2b7d995c56de9474397330c5895c
 - kind: project-relative
   target: copilot
   value: .agents/skills/wait-what

@@ -1,16 +1,16 @@
-# Juego de la Vida
+# Game of Life
 
-Proyecto para crear una versión del Juego de la Vida, un autómata celular ideado por el matemático John Conway.
+Project to build a version of the Game of Life, a cellular automaton devised by mathematician John Conway.
 
-## Reglas del juego
+## Game rules
 
-El juego se desarrolla sobre una cuadrícula de células. Cada célula puede estar viva o muerta y, en cada generación, su estado se determina contando sus ocho vecinas (las células que la rodean, incluidas las diagonales).
+The game takes place on a grid of cells. Each cell can be alive or dead, and in every generation its state is determined by counting its eight neighbors (the cells surrounding it, including diagonals).
 
-Todas las células cambian de estado al mismo tiempo, siguiendo estas reglas:
+All cells change state at the same time, following these rules:
 
-1. Una célula viva con menos de dos vecinas vivas muere por soledad.
-2. Una célula viva con dos o tres vecinas vivas sobrevive a la siguiente generación.
-3. Una célula viva con más de tres vecinas vivas muere por sobrepoblación.
-4. Una célula muerta con exactamente tres vecinas vivas cobra vida por reproducción.
+1. A live cell with fewer than two live neighbors dies of underpopulation.
+2. A live cell with two or three live neighbors survives to the next generation.
+3. A live cell with more than three live neighbors dies of overpopulation.
+4. A dead cell with exactly three live neighbors becomes alive by reproduction.
 
-El proceso se repite generación tras generación. Aunque las reglas son sencillas, las configuraciones iniciales pueden producir patrones que desaparecen, permanecen estables o cambian con el tiempo.
+The process repeats generation after generation. Although the rules are simple, the initial configurations can produce patterns that disappear, remain stable, or change over time.

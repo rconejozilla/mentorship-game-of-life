@@ -1,6 +1,6 @@
-name: "Juego de la Vida"
+name: "Game of Life"
 version: 1.0.0
-description: APM configuration for Juego de la Vida
+description: APM configuration for Game of Life
 targets:
   - copilot
 includes: auto
@@ -11,7 +11,6 @@ dependencies:
     - mattpocock/skills/skills/productivity/grill-me#d81f3a183412e71a5b1e84ca21bc1a35eea03a60
     - mattpocock/skills/skills/productivity/grilling#d81f3a183412e71a5b1e84ca21bc1a35eea03a60
     - mattpocock/skills/skills/productivity/wait-what#d80fa0f
-    - mmadariaga/shared-ai/skills/universal/token-efficient-languages#f105300ba5b9adabf472502aa8f63835c9bab9dd
     - francholab/skills/plugins/francho-decision-records/skills/decision-records#main
   mcp: []
 

@@ -1,38 +1,37 @@
-# Instrucciones del repositorio
+# Repository instructions
 
-## Contexto del proyecto
+## Language
 
-Este proyecto implementa una versión web del Juego de la Vida de John Conway, un autómata celular que evoluciona generación tras generación sobre una cuadrícula. Cada célula está viva o muerta y su siguiente estado depende de sus ocho vecinas, incluidas las diagonales.
+Use English as the default language for all documentation and code in this repository: identifiers, comments, commit messages, and Markdown files (README, ADRs, DDRs, and any other docs). Only deviate from English when a task explicitly requires another language.
 
-Aplica las reglas simultáneamente a todas las células:
+## Project context
 
-1. Una célula viva con menos de dos vecinas vivas muere por soledad.
-2. Una célula viva con dos o tres vecinas vivas sobrevive.
-3. Una célula viva con más de tres vecinas vivas muere por sobrepoblación.
-4. Una célula muerta con exactamente tres vecinas vivas cobra vida.
+See [README.md](../README.md) for the project context and game rules.
 
-## Dirección tecnológica
+## Technology direction
 
-- Usa TypeScript, Vite y HTML Canvas para la aplicación web.
-- Mantén la simulación como lógica TypeScript independiente del DOM y del renderizado. Para calcular una generación, lee el estado completo de la generación anterior antes de producir el nuevo estado.
-- Usa Canvas para representar la cuadrícula; mantén las reglas del autómata fuera de la capa de dibujo.
-- El README no define si los bordes de la cuadrícula se conectan entre sí ni especifica controles o funcionalidades de interfaz. No des por sentadas esas decisiones: sigue los requisitos explícitos de cada tarea.
-- Conserva las dependencias y convenciones que ya existan. Añade herramientas o funcionalidades solo cuando los requisitos lo justifiquen.
+- Use TypeScript, Vite, and HTML Canvas for the web application.
+- Keep the simulation as DOM- and rendering-independent TypeScript logic. To compute a generation, read the entire previous generation's state before producing the new state.
+- Use Canvas to render the grid; keep the automaton's rules out of the drawing layer.
+- The README does not define whether the grid's edges wrap around each other, nor does it specify controls or UI features. Do not assume those decisions: follow each task's explicit requirements.
+- Preserve existing dependencies and conventions. Add tools or features only when the requirements justify it.
 
 ## Commits
 
-Usa Conventional Commits para los mensajes de commit, con este formato (el alcance es opcional):
+Use Conventional Commits for commit messages, with this format (scope is optional):
 
 ```text
-<tipo>(<alcance>): <descripción>
+<type>(<scope>): <description>
 ```
 
-Sin alcance, omite los paréntesis: `<tipo>: <descripción>`.
+Without a scope, omit the parentheses: `<type>: <description>`.
 
-Elige un tipo que describa el cambio, por ejemplo `feat`, `fix`, `docs`, `test`, `refactor`, `build`, `ci` o `chore`. Ejemplos:
+Choose a type that describes the change, e.g. `feat`, `fix`, `docs`, `test`, `refactor`, `build`, `ci`, or `chore`. Examples:
 
 - `feat: add generation controls`
 - `fix(simulation): count diagonal neighbors`
 - `docs: clarify the game rules`
 
-Indica los cambios incompatibles con `!` después del tipo o alcance y documenta su impacto con un pie `BREAKING CHANGE:`.
+Indicate breaking changes with `!` after the type or scope and document their impact with a `BREAKING CHANGE:` footer.
+
+Do not append a `Co-authored-by: Copilot` trailer (or any other AI-authorship trailer) to commit messages.
