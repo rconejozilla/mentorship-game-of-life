@@ -18,20 +18,5 @@ See [README.md](../README.md) for the project context and game rules.
 
 ## Commits
 
-Use Conventional Commits for commit messages, with this format (scope is optional):
-
-```text
-<type>(<scope>): <description>
-```
-
-Without a scope, omit the parentheses: `<type>: <description>`.
-
-Choose a type that describes the change, e.g. `feat`, `fix`, `docs`, `test`, `refactor`, `build`, `ci`, or `chore`. Examples:
-
-- `feat: add generation controls`
-- `fix(simulation): count diagonal neighbors`
-- `docs: clarify the game rules`
-
-Indicate breaking changes with `!` after the type or scope and document their impact with a `BREAKING CHANGE:` footer.
-
-Do not append a `Co-authored-by: Copilot` trailer (or any other AI-authorship trailer) to commit messages.
+Follow the `commit-conventions` skill for commit message format, content, and
+authorship rules.
