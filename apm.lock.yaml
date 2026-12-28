@@ -7,7 +7,7 @@ dependencies:
   name: decision-records
   host: github.com
   resolved_commit: 38282c843940c0907a45feb364248df49d1cb5d5
-  resolved_ref: main
+  resolved_ref: 38282c843940c0907a45feb364248df49d1cb5d5
   version: unknown
   virtual_path: plugins/francho-decision-records/skills/decision-records
   is_virtual: true

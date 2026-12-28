@@ -1,7 +1,7 @@
 {
   "version": 1,
   "counters": {
-    "ADR": 2,
+    "ADR": 6,
     "DDR": 1
   },
   "records": {
@@ -21,6 +21,30 @@
       "sha256": "9193fe3c2d8ab328c2d10252eba469cd748c5c306adf37e36fe9c37f6eaad75b",
       "date": "2026-12-16",
       "approval": "Explicit user approval ('Apruebo el ADR') in the Claude Code architecture grilling session, 2026-12-16",
+      "retirement": null
+    },
+    "ADR-0003": {
+      "sha256": "538afbc9a38a2c9f84b63d942931d35bb3f703be812bab28e346d924682cc493",
+      "date": "2026-12-28",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28",
+      "retirement": null
+    },
+    "ADR-0004": {
+      "sha256": "8da017a29227a439b34be35b7db570662b7572bbdbe69eb8517dcab8ef1cb8b6",
+      "date": "2026-12-28",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28",
+      "retirement": null
+    },
+    "ADR-0005": {
+      "sha256": "9cc2aa26a28a7e5b25e2cd2b5452eee55c6a9a99280e9c5ae68ea68bbd3f434e",
+      "date": "2026-12-28",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28",
+      "retirement": null
+    },
+    "ADR-0006": {
+      "sha256": "5087e17f86b0931d90b77197712d040a6dcc07062e774089d461db1259e3539b",
+      "date": "2026-12-28",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28",
       "retirement": null
     }
   },
@@ -45,6 +69,34 @@
       "id": "ADR-0002",
       "sha256": "9193fe3c2d8ab328c2d10252eba469cd748c5c306adf37e36fe9c37f6eaad75b",
       "approval": "Explicit user approval ('Apruebo el ADR') in the Claude Code architecture grilling session, 2026-12-16"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-28T09:05:51.695Z",
+      "id": "ADR-0003",
+      "sha256": "538afbc9a38a2c9f84b63d942931d35bb3f703be812bab28e346d924682cc493",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-28T09:07:10.882Z",
+      "id": "ADR-0004",
+      "sha256": "8da017a29227a439b34be35b7db570662b7572bbdbe69eb8517dcab8ef1cb8b6",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-28T09:09:16.693Z",
+      "id": "ADR-0005",
+      "sha256": "9cc2aa26a28a7e5b25e2cd2b5452eee55c6a9a99280e9c5ae68ea68bbd3f434e",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-28T09:10:33.368Z",
+      "id": "ADR-0006",
+      "sha256": "5087e17f86b0931d90b77197712d040a6dcc07062e774089d461db1259e3539b",
+      "approval": "Explicit user approval of the exact draft in the Copilot kata-base grilling session b41dc8ff-3763-4468-a062-968ac2d9cc1f, 2026-12-28"
     }
   ]
 }

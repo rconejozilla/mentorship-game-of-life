@@ -2,15 +2,15 @@
 name: project-guardrails
 description: >
   Project-wide guardrails for this repository: pointers to the commit and
-  language rules, plus the decision-record draft rule and how both are
-  enforced by git hooks.
+  language rules, plus the decision-record draft and main-branch rules and
+  how they are enforced by git hooks.
   TRIGGER when: about to commit, or asked about this repository's guardrails.
 ---
 
 ## Guardrails
 
-This project enforces three rules. Each lives in a single place; this skill
-only names them and owns the one rule that has no other home, plus the
+This project enforces four rules. Each lives in a single place; this skill
+only names them and owns the rules that have no other home, plus the
 mechanical enforcement shared by all of them.
 
 1. **Commit messages** — see the `commit-conventions` skill.
@@ -20,32 +20,30 @@ mechanical enforcement shared by all of them.
    `docs/decisions/drafts`). Resolve each draft first with the
    `decision-records` skill: `accept`, `supersede`, or `retire` it, then
    remove the original draft file (the CLI does not delete it automatically).
+4. **No commits on `main`** — work on another branch; the branch model is in
+   the Branches section of `CONTRIBUTING.md`.
 
 ## Mechanical enforcement
 
-Rules 1 and 3 are checked by git hooks committed in [`.githooks/`](../../../.githooks),
+Rules 1, 3, and 4 are checked by git hooks committed in [`.githooks/`](../../../.githooks),
 invoking the scripts bundled in [`scripts/`](scripts):
 
-- `.githooks/pre-commit` runs [`check-no-draft-decisions.mjs`](scripts/check-no-draft-decisions.mjs),
-  then `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, and `pnpm test`.
+- `.githooks/pre-commit` runs `pnpm precommit`, which runs
+  [`check-branch.mjs`](scripts/check-branch.mjs) and then `pnpm check`. The
+  list of checks lives only in the `package.json` scripts, described in the
+  Checks section of `CONTRIBUTING.md`; CI runs the same `check` script.
 - `.githooks/commit-msg` runs [`check-commit-message.mjs`](scripts/check-commit-message.mjs).
 
 Rule 2 (language) is a reasoning/response rule and has no mechanical check:
 a git hook cannot reliably detect the language of a diff or message.
 
-Git does not read hooks from `.githooks/` by default. Each clone must run,
-once:
-
-```sh
-git config core.hooksPath .githooks
-```
-
-This is documented in the development setup section of `CONTRIBUTING.md`. Both hooks can
-be bypassed with `git commit --no-verify`; that is git's standard escape
-hatch and is not worked around here.
+`pnpm install` points git at `.githooks/` through the `prepare` script. Both
+hooks can be bypassed with `git commit --no-verify`; that is git's standard
+escape hatch and is not worked around here. The GitHub rulesets and CI are
+the effective guarantee on the shared repository.
 
 Run the tests with:
 
 ```sh
-node --test .agents/skills/project-guardrails/tests/project-guardrails.test.mjs
+pnpm test:scripts
 ```

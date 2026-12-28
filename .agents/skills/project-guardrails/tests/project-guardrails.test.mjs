@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import { isProtectedBranch } from "../scripts/check-branch.mjs";
 import { validate } from "../scripts/check-commit-message.mjs";
 import { findPendingDrafts } from "../scripts/check-no-draft-decisions.mjs";
 
@@ -73,4 +74,18 @@ test("honors a custom drafts path from decision-records.config.json", (t) => {
   mkdirSync(join(root, "proposals"), { recursive: true });
   writeFileSync(join(root, "proposals/pending.md"), "draft");
   assert.deepEqual(findPendingDrafts(["--root", root]), ["proposals/pending.md"]);
+});
+
+test("protects main", () => {
+  assert.equal(isProtectedBranch("main"), true);
+});
+
+test("allows kata and working branches", () => {
+  assert.equal(isProtectedBranch("kata/01-agents"), false);
+  assert.equal(isProtectedBranch("kata/01-agents-alice"), false);
+  assert.equal(isProtectedBranch("chore/kata-base-setup"), false);
+});
+
+test("allows a detached HEAD", () => {
+  assert.equal(isProtectedBranch(""), false);
 });
