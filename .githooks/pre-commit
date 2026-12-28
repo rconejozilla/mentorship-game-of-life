@@ -1,10 +1,4 @@
 #!/bin/sh
-# Blocks the commit while any decision-record draft is left unresolved,
-# or while type-check, lint, format, or tests fail.
+# Runs the checks defined by the "precommit" script in package.json.
 # See .agents/skills/project-guardrails/SKILL.md for the rules this enforces.
-set -e
-node "$(git rev-parse --show-toplevel)/.agents/skills/project-guardrails/scripts/check-no-draft-decisions.mjs"
-pnpm typecheck
-pnpm lint
-pnpm format:check
-pnpm test
+exec pnpm precommit

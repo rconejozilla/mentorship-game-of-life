@@ -11,7 +11,7 @@ dependencies:
     - mattpocock/skills/skills/productivity/grill-me#d81f3a183412e71a5b1e84ca21bc1a35eea03a60
     - mattpocock/skills/skills/productivity/grilling#d81f3a183412e71a5b1e84ca21bc1a35eea03a60
     - mattpocock/skills/skills/productivity/wait-what#d80fa0f
-    - francholab/skills/plugins/francho-decision-records/skills/decision-records#main
+    - francholab/skills/plugins/francho-decision-records/skills/decision-records#38282c843940c0907a45feb364248df49d1cb5d5
   mcp: []
 
 scripts: {}

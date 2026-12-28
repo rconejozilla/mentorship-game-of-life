@@ -1,6 +1,10 @@
 # Game of Life
 
-Project to build a version of the Game of Life, a cellular automaton devised by mathematician John Conway.
+Base repository for code katas around the Game of Life, a cellular automaton devised by mathematician John Conway. Each kata explores the same problem in a different direction, for example with autonomous agents or in another coding style.
+
+## Katas
+
+Each kata lives on its own branch, whose README states the goal. Browse the [kata branches on GitHub](https://github.com/rconejozilla/mentorship-game-of-life/branches/all?query=kata%2F) to pick one, and see [CONTRIBUTING.md](CONTRIBUTING.md#branches) for how to work on it.
 
 ## Game rules
 

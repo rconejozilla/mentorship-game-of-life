@@ -13,10 +13,15 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:scripts": "node --test \".agents/skills/project-guardrails/tests/*.test.mjs\"",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "check": "node .agents/skills/project-guardrails/scripts/check-no-draft-decisions.mjs && pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm test:scripts",
+    "precommit": "node .agents/skills/project-guardrails/scripts/check-branch.mjs && pnpm check",
+    "ci": "pnpm check && pnpm build && node .agents/skills/decision-records/scripts/decision-records.mjs validate && pnpm audit --audit-level=moderate",
+    "prepare": "node scripts/install-hooks.mjs"
   },
   "devDependencies": {
     "@babel/core": "^8.1.9",
